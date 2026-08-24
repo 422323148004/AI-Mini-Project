@@ -37,17 +37,6 @@ During this project, I explored AI tools such as:
 
 These tools were used for learning, coding assistance, debugging, research, and improving productivity.
 
-## 🚀 How to Run the Project
-
-1. Clone this repository:
-
-```bash
-git clone https://github.com/your-username/ai-study-assistant.git
-```
-
-2. Open the project folder.
-
-3. Open `index.html` in your browser.
 
 4. If the project uses an AI API, configure your API key according to the project's JavaScript/configuration instructions.
 
